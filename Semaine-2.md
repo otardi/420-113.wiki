@@ -1,4 +1,4 @@
-# Semaine 2 - La carte-mère
+# La carte-mère
 
 
 La *carte-mère* d'un ordinateur est un circuit imprimé de taille relativement grande qui permet la communication entre les différents périphériques. Certains de ceux-ci peuvent être directement soudés sur elle, mais elle dispose de nombreux ports et emplacements permettant d'en ajouter d'autres selon nos besoins. 
