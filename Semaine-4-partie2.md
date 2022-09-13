@@ -1,4 +1,4 @@
-# Semaine 4 (suite) - Gestion des machines virtuelles (VM)
+# Gestion des machines virtuelles (VM)
 
 Dans ce qui suit on se penche sur les différentes fonctionnalités de VMWare Workstation.
 
