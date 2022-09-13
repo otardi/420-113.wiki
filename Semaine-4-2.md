@@ -14,7 +14,7 @@ Il y a plusieurs moyens d'arrêter une VM.
 ## Propriétés d'une VM
 Lors de la création de la VM, il est possible de définir plusieurs options, comme on l'a vu plus haut. Ces paramètres restent accessibles après la création de la VM. Pour ce faire on doit aller dans le menu `VM -> Settings` (aussi accessible avec un `clic-droit` sur le nom de la VM dans le panneau de gauche). Ces paramètres peuvent être modifiés, mais pour ce faire il faut éteindre la VM.
 
-![settings](img/settings.png)
+![settings](images/settings.png)
 
 Ce qu'on modifie ici sont les composantes matérielles virtualisées de la VM. Pour certaines composantes (par exemple les disques, les interfaces réseau, etc.) il est possible d'en ajouter ou d'en supprimer (boutons `Add` et `Remove`).
 
@@ -52,11 +52,11 @@ Les *instantanés* permettent de sauvegarder l'état d'une VM à un moment spéc
 
 Pour créer un instantané, on peut aller dans le menu `VM -> Snapshots -> Take Snapshot`. Il est possible de lui donner un nom et une courte description:
 
-![snap](img/snap.png)
+![snap](images/snap.png)
 
 Pour gérer les instantanés, il faut aller dans le menu `VM -> Snapshots -> Snapshot Manager`. Ceci affiche la fenêtre suivante:
 
-![snapman](img/snapman.png)
+![snapman](images/snapman.png)
 
 Ici on peut voir tous les instantanés qui existent pour cette VM. On peut revenir à un instantané précédent avec le bouton `Go To`, mais  également les cloner ou les supprimer. 
 
