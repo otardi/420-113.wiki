@@ -38,11 +38,11 @@ On peut changer le mot de passe pour démarrer le PC, le mot de passe du BIOS, e
 ### Réinitialisation du mot de passe d'administrateur
 Sur les PC du parc informatique d'une organisation, le BIOS est généralement protégé par mot de passe: c'est le cas avec nos PC. Pour permettre un accès au BIOS sans mot de passe, on doit enlever le cavalier ("jumper") correspondant sur la carte-mère.
 
-![jump](img/jump.jpg)
+![jump](images/jump.jpg)
 
 Ensuite, démarrez le PC et appuyez sur `F10` immédiatement. Vous arriverez à la configuration du BIOS; utilisez les flèches pour accéder à l'onglet `Sécurité`:
 
-![sec](img/sec.jpg)
+![sec](images/sec.jpg)
 
 En sélectionnant `Création du mot de passe administrateur BIOS`, on vous demande de remettre en place le cavalier. Ensuite, redémarrez le PC et entrez une nouvelle fois dans le BIOS. Cette fois-ci, vous pourrez changer le mot de passe.
 
@@ -56,14 +56,14 @@ Pour réinitialiser tous les paramètres du BIOS (mais pas les mots de passe), l
 
 1. Éteindre le PC, puis le déconnecter. Ensuite, appuyez sur le bouton de démarrage pour vider complètement le bloc d'alimentation.
 2. Appuyez 5 secondes sur le bouton CMOS:
-![cmos](img/cmos.jpg)
+![cmos](images/cmos.jpg)
 3. Rebranchez puis redémarrez le PC. Vous devrez redémarrer plusieurs fois: étant donné la réinitialisation du BIOS le système détectera quelques erreurs.
 4. Accédez au BIOS puis réglez l'horloge en allant dans `Main` -­> `Change Date and Time`.
 
 
 ## Paramètres avancés
 
-![adv](img/adv.jpg)
+![adv](images/adv.jpg)
 
 Cette section permet de configurer la plupart des paramètres matériels du PC. 
 
@@ -72,7 +72,7 @@ Une des fonctionnalités du BIOS qui est souvent utilisée est de modifier l'ord
 
 Allez dans la section `Advanced` puis `Boot Options`, et descendez la liste jusqu'à `UEFI Boot Order`:
 
-![bootuefi](img/uefiboot.jpg)
+![bootuefi](images/uefiboot.jpg)
 
 Vous pouvez monter ou descendre un périphérique dans la liste avec les flèches sur le clavier.
 
