@@ -19,7 +19,7 @@ Les PC, serveurs et autres ordinateurs peuvent avoir différentes tailles; ainsi
 ## Alimentation 
 Le bloc d'alimentation doit subvenir aux besoins de toutes les composantes. Certaines d'entre elles reçoivent leur alimentation via la carte-mère (par exemple, la mémoire, les ports USB, etc.), mais d'autres doivent parfois être directement branchées sur le bloc d'alimentation (notamment les disques et certaines cartes graphiques). Ainsi, le nombre et le type de ses connecteurs et sa puissance totale sont des paramètre importants.
 
-![alimentation](https://commons.wikimedia.org/wiki/File:OCZ_600W_power_supply_unit.JPG)
+![alimentation](images/alim.jpg)
 [*source: https://commons.wikimedia.org/wiki/File:OCZ_600W_power_supply_unit.JPG*](https://commons.wikimedia.org/wiki/File:OCZ_600W_power_supply_unit.JPG)
 
 ## Carte-mère : composantes électroniques diverses
