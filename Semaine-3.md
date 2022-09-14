@@ -38,7 +38,7 @@ On peut changer le mot de passe pour démarrer le PC, le mot de passe du BIOS, e
 ### Réinitialisation du mot de passe d'administrateur
 Sur les PC du parc informatique d'une organisation, le BIOS est généralement protégé par mot de passe: c'est le cas avec nos PC. Pour permettre un accès au BIOS sans mot de passe, on doit enlever le cavalier ("jumper") correspondant sur la carte-mère.
 
-![jump](images/jump.jpg)
+<kbd>![jump](images/jump.jpg)</kbd>
 
 Ensuite, démarrez le PC et appuyez sur `F10` immédiatement. Vous arriverez à la configuration du BIOS; utilisez les flèches pour accéder à l'onglet `Sécurité`:
 
