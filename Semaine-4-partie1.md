@@ -15,12 +15,11 @@ Les usages de la virtualisation sont très nombreux, par exemple:
 + Vérifier le fonctionnement d'un programme sur différentes plateformes
 + Faciliter la maintenance des systèmes informatiques
 
-# Gestion des machines virtuelles (VM)
+## Gestion des machines virtuelles (VM)
 
 Dans ce qui suit on se penche sur les différentes fonctionnalités de VMWare Workstation.
 
-## États des VM
-Pour démarrer une VM, il s'agit d'aller dans le menu `VM -> Power -> Start Up Guest`.
+Tout d'abord, pour démarrer une VM, il s'agit d'aller dans le menu `VM -> Power -> Start Up Guest`.
 
 Il y a plusieurs moyens d'arrêter une VM. 
 + **Mettre en pause**: Stoppe l'exécution de tous les processus sur la VM, sans arrêter la VM. Il est impossible de fermer *Workstation* si des VM sont dans cet état.
