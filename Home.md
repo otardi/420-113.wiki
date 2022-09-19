@@ -1,1 +1,1 @@
-Welcome to the 420-113 wiki!
+Ce wiki contient les notes du cours Système d'exploitation.
