@@ -1,4 +1,4 @@
-# Création d'une VM *Debian* dans *VMWare Workstation*
+## Création d'une VM *Debian* dans *VMWare Workstation*
 Dans ce qui suit nous allons voir les étapes de création d'une VM linux *Debian*.
 
 ### 1. Créer une VM "vide"
