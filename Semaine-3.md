@@ -1,4 +1,4 @@
-# BIOS et installation d'un système d'exploitation
+# BIOS
 
 Que se passe-t-il au démarrage d'un ordinateur?
 
