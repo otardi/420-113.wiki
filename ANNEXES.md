@@ -32,7 +32,7 @@ La dernière fenêtre affiche l'ensemble des paramètres de la VM. Le bouton `Cu
 
 
 ### 2. Se procurer le fichier ISO
-Pour installer un système d'exploitation, on doit habituellement obtenir une clé USB ou un DVD d'installation qui contient les fichiers requis pour installer le SE. Le terme ISO désigne un format de fichier qui correspond à l'image d'un DVD et de tout ce qu'il contient. La grande majorité des SE peuvent être installés à partir de fichiers ISO; ici, nous allons télécharger celui de la dernière version de Debian, disponible à l'URL suivant: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-11.4.0-amd64-netinst.iso.
+Pour installer un système d'exploitation, on doit habituellement obtenir une clé USB ou un DVD d'installation qui contient les fichiers requis pour installer le SE. Le terme ISO désigne un format de fichier qui correspond à l'image d'un DVD et de tout ce qu'il contient. La grande majorité des SE peuvent être installés à partir de fichiers ISO; ici, nous allons télécharger celui de la dernière version de Debian, disponible à l'URL suivant: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-11.5.0-amd64-netinst.iso.
 
 Puisque le fichier ISO du SE correspond à l'image de DVD d'installation, on doit l'utiliser dans le lecteur DVD virtuel de la VM qu'on vient de créer. Dans l'onglet de votre VM *Debian*, cliquez sur la ligne `CD/DVD (IDE)`. Ceci ouvrira un dialogue où vous pourrez sélectionner le fichier ISO:
 
