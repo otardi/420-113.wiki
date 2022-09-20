@@ -73,28 +73,26 @@ ATTENTION: Pour la mémoire DDR4, la plupart des cartes-mère peuvent s'ajuster 
 
 ![dimm](images/dimm.jpg)
 
-## Ports PCI-Express
+## Ports 
+### PCI-Express
 Les ports PCI (*Peripheral Component Interconnect*) sont des ports génériques qui servent à connecter différents types de périphériques. *PCI-Express* (ou PCIe) est une version évoluée de PCI, plus rapide et plus récente.
 
 ![pcie](images/pcie.jpg)
 
 Étant donné que les périphériques PCIe peuvent être de nombreux types (cartes graphiques, interfaces réseau ou wifi, stockage NVMe), la quantité de données transmis par ces ports peuvent être variable, et donc leurs tailles peuvent être différentes. Il y a 4 tailles possibles: x1, x4, x8 et x16. Le standard PCIe permet cependant que des périphériques de petite taille soient utilisés dans les ports de taille plus grande.
 
-## Ports SATA
+### Ports SATA
 ![sata](images/sata.jpg)
 La norme SATA (*Serial AT Attachment*) est utilisée pour connecter des périphériques de stockage (disques et lecteurs DVD). Quoique très répandue, elle est relativement ancienne car elle date du début des années 2000, mais elle est le standard pour les disques durs à plateau. Dans le cas des disques "SSD", le norme NVMe tend à la remplacer car elle permet de meilleures performances.
 
 Il peut y avoir plusieurs ports SATA sur une carte-mère. En général, on doit brancher le disque de démarrage sur le port SATA 0; mais il est possible de contourner cette obligation grâce à un paramètre de configuration dans le BIOS.
 
 
-## Connecteurs USB
+### Connecteurs USB
 ![ports1](images/ports1.jpg)
 Les ports USB (*Universal Serial Bus*), bien connus, servent à connecter une foule de périphériques différents. Leur utilité vient du fait qu'ils se configurent automatiquement, que les périphériques sont reconnus au moment de leur branchement (pas besoin de redémarrer le PC) et qu'ils permettent de transmettre du courant électrique de faible intensité.
 
 La norme USB a beaucoup évolé depuis sa création: en conséquence il existe plusieurs types de connecteurs et de vitesses de transfert. Par exemple, entre USB-2 et USB-3, les taux de transferts sont passés de 480 Mbps à 5 Gbps (puis à 40 Gbps avec USB-4). Afin de distinguer les ports rapides des ports lents, on donne la couleur bleue aux ports USB-3.
-
-## Ports externes
-Il arrive parfois que les cartes-mère contiennent des ports pour des normes désuètes ou très peu utilisées. Dans notre HP 400 G3, il y en a quelques uns.
 
 ### Ports PS/2
 ![ps2](images/ps2.jpg)
