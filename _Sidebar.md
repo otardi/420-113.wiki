@@ -10,4 +10,4 @@
 
 ## Annexe
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
-+ [Procédure de multi-amorçage *Windows 10* et *Linux Debian*](https://github.com/otardi/420-113/wiki/Annexe1)
++ [Procédure de multi-amorçage *Windows 10* et *Linux Debian*](https://github.com/otardi/420-113/wiki/Annexe2)
