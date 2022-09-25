@@ -41,7 +41,7 @@ On appelle cette chaîne de caractères l'*invite de commandes*. Elle contient l
 
 ## Hiérarchie du système de fichiers
 En linux vous êtes toujours dans un répertoire:
-![fslinux](fslinux.svg)
+![fslinux](fslinux.png)
 
 Le système de fichiers est composé de fichiers et de répertoires qui forment une hiérarchie: dans le schéma ci-dessus (qui contient seulement une partie des fichiers et répertoires dans linux), les répertoires sont en blanc et les fichiers en bleu. On nomme **racine** le sommet de cette hiérarchie; en linux elle est désignée par `/`.
 
