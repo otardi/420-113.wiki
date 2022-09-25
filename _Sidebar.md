@@ -8,7 +8,7 @@
 
 ## [Semaine 4 - Virtualisation](https://github.com/otardi/420-113/wiki/Semaine-4)
 
-## [Semaine 6 - Intro linux](https://github.com/otardi/420-113/wiki/Semaine-6)
+## [Semaine 6 - Intro à linux](https://github.com/otardi/420-113/wiki/Semaine-6)
 
 ## Annexes
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
