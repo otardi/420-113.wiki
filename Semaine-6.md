@@ -132,6 +132,12 @@ leon@debian:~$ cat /etc/hosts
 leon@debian:~$ cat .bashrc
 ```
 
+<!-- 
+ REMARQUES: Différence de coloration entre fichiers et répertoires; ­
+ `cat` répertoire et `ls` fichier;  
+ `file` permet de voir le type de fichier  
+ `cat /dev/random`
+-->
 
 # Modifier le système de fichiers
 
@@ -235,7 +241,9 @@ leon@debian:~$ cp dir1/* .
 leon@debian:~$ mv f* dir2/
 leon@debian:~$ cp f4 dir?
 ```
-
+<!-- 
+FUN TIMES: faites un snapshot et faites rm -rf /
+>
 
 <!---
 ## Liens symboliques
