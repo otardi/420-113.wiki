@@ -49,7 +49,7 @@ Dans cette section on peut effectuer des opérations sur les disques virtuels. C
 Ici on peut associer un fichier ISO au lecteur virtuel de la VM.
 
 ### **Adaptateur réseau**
-Permet de choisir le type de connexion au réseau de la VM (plus de détails dans la section *Mise en réseau*).
+Permet de choisir le type de connexion au réseau de la VM (plus de détails dans la section *Connexion au réseau*).
 
 ### **Carte son, Imprimante, Contrôleur USB**
 Donne à la VM l'accès à ces périphériques sur l'hôte physique.
