@@ -152,6 +152,7 @@ Il est possible de créer, supprimer, copier ou déplacer des fichiers et des r�
 | Supprimer un fichier | `rm` | *ReMove* |
 | Copier un fichier | `cp` | *CoPy* |
 | Déplacer un fichier | `mv` | *MoVe* |
+| Créer un raccourci | `ln` | *LiNk* |
 
 ### `touch`
 Crée un fichier vide. L'argument de la commande est le chemin du fichier.
@@ -230,6 +231,22 @@ leon@debian:~$ mv abc def
 leon@debian:~$ mv -r rep1/ rep2/
 ```
 
+### `ln`
+Crée un raccourci (un *lien*) vers une **cible**, qui peut être fichier ou un répertoire. Avec un seul argument (`ln CIBLE`), le lien est créé dans le répertoire courant; pour créer le lien ailleurs, on doit donner son nom comme deuxième argument (`ln CIBLE LIEN`).
+
+Il existe deux types de liens: **physique** et **symbolique**:
++ Les liens *physiques* sont des noms de fichiers qui pointent sur l'espace disque où l'original est stocké. Tous les liens physiques vers un fichier doivent être supprimés pour qu'un fichier soit supprimé.
++ Les liens *symboliques* sont des noms de fichiers qui pointent sur d'autres noms de fichiers. Si la cible est supprimée, le lien existera toujours mais ne fonctionnera plus.
+
+Il est préférable d'utiliser des liens symboliques. Pour cela la commande `ln` doit être lancée avec l'option `-s`.
+
+*Exemples*:
+```
+leon@debian:~$ ln -s /etc/
+leon@debian:~$ ln -s /etc/hostname
+leon@debian:~$ ln -s /etc/hostname nomHote
+```
+
 ## Caractères génériques
 Dexu caractères spéciaux peuvent être utilisés lorsqu'on désigne un fichier: `*` et `?`. Il permettent de remplacer des caractères dans les noms de fichiers ou de répertoires.
 + `?` remplace n'importe quel caractère unique;
@@ -241,6 +258,8 @@ leon@debian:~$ cp dir1/* .
 leon@debian:~$ mv f* dir2/
 leon@debian:~$ cp f4 dir?
 ```
+
+
 <!-- 
 FUN TIMES: faites un snapshot et faites rm -rf /
 >
