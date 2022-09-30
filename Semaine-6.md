@@ -55,12 +55,14 @@ Le *chemin absolu* est le nom du fichier ou du répertoire précédé de tous se
 Aussi, on peut utiliser deux raccourcis pour désigner des répertoires en linux:
 + `.` pour le répertoire courant
 + `..` pour le répertoire parent
++ `~` pour le répertoire personnel
   
 Par exemple, si on se trouve dans le répertoire `/usr/bin`:
 + `..` est égal à `/usr`
 + `.` est égal à `/usr/bin`
 + `./gzip` est égal à `/usr/bin/gzip`
 + `../share/gcc` est égal à `/usr/share/gcc`
++ `~` est égal à `/home/UTIL`, où "UTIL" est le nom de l'utilisateur connecté.
 
 ## Commandes utiles
 | But | Commande | Signification |
