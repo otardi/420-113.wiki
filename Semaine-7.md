@@ -253,17 +253,62 @@ La commande `chmod` doit ensuite être suivie de 3 nombres (le premier pour l'*u
 14. Essayez de changer le groupe du fichier `doc25` pour 'bleu' avec la commande `chown`. Pourquoi selon vous l'opération n'est-elle pas permise?
 
    
-<!--
-## Sudo
-Sudo > su parce que:
-+ sudo utilise le mdp de l'utilisateur et non root, donc le mdp de root peut rester secret
-+ c'est root qui ajoute les sudoers, donc plus de controle
-+ moins risqué car 1 commande à la fois
-+ on est plus conscient de l'élévation de privilèges
+## Élévation de privilèges
+Dans linux il y a un utilisateur qui a toutes les permissions : ***root***. Lorsqu'on a ouvert une session en tant que *root*, il est possible de lire, écrire et créer n'importe quel fichier, et il est aussi possible de modifier les permissions de n'importe uel fichier.
 
-/etc/sudoers
+Étant donné le risque de sécurité que cela constitue, plusieurs distributions linux empêchent carrément de se connecter comme *root*. Le compte *root* existe, mais on doit l'utiliser par le biais d'une commande particulière : `su`.
+
+<!--
+### `su`
+Cette commande ("Substitute User") ouvre une session au nom d'un autre utilisateur, avec tous les privilèges de celui-ci. On l'utilise généralement pour ouvrir une session comme *root* à partir d'une autre session.
+
+Pour ouvrir une session comme un autre utilisateur "normal", on donne son nom à la suite de la commande et ensuite on donne son mot de passe, comme suit:
+```bash
+info@debian:~$ su alice
+Mot de passe : 
+alice@debian:/home/info$ _
+```
+Si on ne met pas le nom d'un utilisateur après `su`, c'est sur le compte de *root* qu'on se connecte:
+```bash
+info@debian:~$ su 
+Mot de passe : 
+root@debian:/home/info$ _
+```
+Remarquez qu'on ne change pas de répertoire suite à cette commande: à la première ligne, l'invite de commande montre qu'on se trouve dans le répertoire `~`, le répertoire personnel de *info*, mais après avoir changé d'utilisateur on utilise le chemin absolu `/home/info` car pour le nouvel utilisateur ce n'est plus le répertoire personnel (`~` ne correspond plus à `/home/info`).
+
+Si on souhaite se retrouver dans l'environnement de l'utilisateur (répertoire personnel et variables), on ajoute l'option `-`:
+```bash
+info@debian:~$ su - sam
+Mot de passe : 
+sam@debian:~$ _
+```
+> **ATTENTION**: Dans plusieurs distributions linux, l'utilisateur *root* est créé sans mot de passe. Il est donc impossible de se connecter sur son compte en utilisant `su`
+
+### `sudo`
+Cette commande ("Substitute User Do") permet de lancer une autre commande avec les privilèges de *root*. Il s'agit d'invoquer `sudo` suivi de la commande complète qu'on veut exécuter, suivie de son propre mot de passe:
+```bash
+info@debian:~$ cat /etc/shadow
+cat: /etc/shadow: Permission non accordée
+info@debian:~$ sudo cat /etc/shadow
+[sudo] Mot de passe de info :
+...
+``` 
+ Attention, pour pouvoir utiliser `sudo`, un utilisateur doit être membre du groupe *sudo* ou encore être spécifié dans le fichier `/etc/sudoers`.
+
+Il est préférable, du point de vue de la sécurité, d'utiliser `sudo` plustôt que `su`. Les raisons sont les suivantes:
++ `sudo` utilise le mot de passe de l'utilisateur qui appelle `sudo`, donc le mot de passe de `root` n'a pas besoin d'être partagé
++ C'est *root* qui décide qui peut exécuter la commande `sudo`, donc il y a un meilleur contrôle
++ Le risque d'erreur est moins grand car on ne peut lancer qu'une commande à la fois
++ Le fait d'utiliser `sudo` a pour effet que les utilisateurs sont conscients d'utiliser une commande privilégiée et possiblement "dangereuse" 
+
+
 
 -->
+
+
+
+  
+
 
 
 
