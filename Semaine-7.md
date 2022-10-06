@@ -141,18 +141,6 @@ root@debian:~$ id
 root@debian:~$ id bob
 ```
   
-## EXERICES
-> Pour faire ces exercices, prenez tout d'abord le rôle de *root* en lançant la commande `sudo su -`.
-
-1. Créez un utilisateur nommé 'sam' avec la commande `adduser`. Testez votre commande en ouvrant une session pour cet utilisateur dans Debian.
-2. Créez un utilisateur nommé 'tom' avec la commande `useradd` et les options requises, puis donnez-lui un mot de passe avec `passwd`. Testez votre commande en ouvrant une session pour cet utilisateur dans Debian.
-3. Créez le groupe 'dev' avec la commande `groupadd`. 
-4. Ajoutez 'tom' au groupe 'dev' avec la commande `usermod`.
-5. Créez le groupe 'net' avec la commande `addgroup`. 
-6. Créez un utilisateur nommé 'gus' et ajoutez-le au groupe 'net' **en une seule commande**. Donnez-lui ensuite un mot de passe avec `passwd`. Testez votre commande en ouvrant une session pour cet utilisateur dans Debian.
-7. Changez le nom de l'utilisateur 'tom' pour 'thomas' et ajoutez-le au groupe 'net'.
-8. Déplacez tous les fichiers de son répertoire personnel vers `/home/thomas`.
-
 
 ## Permissions
 
@@ -234,23 +222,7 @@ La commande `chmod` doit ensuite être suivie de 3 nombres (le premier pour l'*u
 + `chmod 700 doc2`: Les permissions sur *doc2* seront `rwx------` (le propriétaire a les droits de lecture, écriture et exécution)
 + `chmod 644 doc2`: Les permissions sur *doc2* seront `rw-r--r--`
 
-## EXERICES
-> Pour faire ces exercices, prenez tout d'abord le rôle de *root* en lançant la commande `sudo su -`.
->
-1. Créez le fichier `/tmp/f1`. Quel groupe et quel utilisateur en sont les propriétaires? Quelles sont les permissions des autres utilisateurs sur ce fichier?
-2. Ajoutez les permissions de lecture pour les membres du groupe propriétaire pour obtenir `-rw-rw-r--`. Utilisez la notation symbolique et la notation octale.
-3. Donnez les permissions de lecture à tous afin d'avoir `-rwxrwxrwx`. Utilisez la notation symbolique et la notation octale.
-4. Créez 3 utilisateurs: 'amine', 'bryan' et 'clo'. 
-5. Dans le répertoire personnel de *clo*, créez un fichier nommé 'plan.txt'
-6. Ajoutez 'amine' et 'bryan' dans un groupe nommé 'collab'
-7. Avec la commande `chmod`, donnez les droits `rw` aux membres du groupe 'collab' sur le fichier 'plan.txt'
-8. Testez ce que vous avez fait en vous connectant comme 'amine' et 'bryan' puis en essayant de modifer `/home/clo/plan.txt` avec le programme *gedit*
-9. Créez deux groupes nommés 'rouge' et 'bleu', puis un utilisateur nommé 'fred' membre du groupe 'rouge'. Il doit avoir un répertoire personnel et un mot de passe.
-10. Déconnectez-vous puis ouvrez une session avec le compte de 'fred'.
-11. Créez le fichier `/home/fred/doc25`
-12. Utilisez la commande ``
-13. Changez le groupe du fichier `doc25` pour 'rouge' avec la commande `chown`.
-14. Essayez de changer le groupe du fichier `doc25` pour 'bleu' avec la commande `chown`. Pourquoi selon vous l'opération n'est-elle pas permise?
+
 
    
 ## Élévation de privilèges
@@ -301,6 +273,7 @@ Il est préférable, du point de vue de la sécurité, d'utiliser `sudo` plustô
 + Le risque d'erreur est moins grand car on ne peut lancer qu'une commande à la fois
 + Le fait d'utiliser `sudo` a pour effet que les utilisateurs sont conscients d'utiliser une commande privilégiée et possiblement "dangereuse" 
 
+### EXERCICES
 
 
 -->
