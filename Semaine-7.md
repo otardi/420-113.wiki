@@ -230,7 +230,7 @@ Dans linux il y a un utilisateur qui a toutes les permissions : ***root***. Lors
 
 Étant donné le risque de sécurité que cela constitue, plusieurs distributions linux empêchent carrément de se connecter comme *root*. Le compte *root* existe, mais on doit l'utiliser par le biais d'une commande particulière : `su`.
 
-<!--
+
 ### `su`
 Cette commande ("Substitute User") ouvre une session au nom d'un autre utilisateur, avec tous les privilèges de celui-ci. On l'utilise généralement pour ouvrir une session comme *root* à partir d'une autre session.
 
@@ -273,10 +273,7 @@ Il est préférable, du point de vue de la sécurité, d'utiliser `sudo` plustô
 + Le risque d'erreur est moins grand car on ne peut lancer qu'une commande à la fois
 + Le fait d'utiliser `sudo` a pour effet que les utilisateurs sont conscients d'utiliser une commande privilégiée et possiblement "dangereuse" 
 
-### EXERCICES
 
-
--->
 
 
 
