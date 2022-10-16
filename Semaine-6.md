@@ -103,7 +103,7 @@ leon@debian:~$ ls -al .
 ``` 
 
 ### `cd`
-Change le répertoire courant. L'argumnt de la commande est le répertoire où on veut aller. 
+Change le répertoire courant. L'argument de la commande est le répertoire où on veut aller. 
 
 Si on ne donne aucun argument, on se retrouve dans notre répertoire personnel. 
 
@@ -112,9 +112,10 @@ Si on donne `-` comme argument on ira dans le dernier répertoire où on était.
 *Exemples*
 ```
 leon@debian:~$ cd /etc/init.d
-leon@debian:~$ cd ..
-leon@debian:~$ cd -
-leon@debian:~$ cd
+leon@debian:/etc/init.d$ cd ..
+leon@debian:/etc$ cd -
+leon@debian:/etc/init.d$ cd
+leon@debian:~$
 ```
 
 ### `file`

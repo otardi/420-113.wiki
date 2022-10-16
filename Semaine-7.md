@@ -66,6 +66,8 @@ Contient les informations relatives aux mots de passe des utilisateurs. Le mot d
 Contient des informations (sous formes de variables) utilisées lors de la création des utilisateurs.
 
 <!--
+Quiz semaine 6 next
+Attention: travaux à remettre en classe = pas notés
 Faire adduser, regarder /etc/passwd, /etc/shadow, /etc/home, login/logout
 Faire useradd: entrée dans /etc/passwd et les liens sont là mais pas de /home/, shell différent, ni de login possible (mdp absent)
 + Manque le mdp, le répertoire perso, le shell
