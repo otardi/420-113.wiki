@@ -12,7 +12,7 @@ Le *gestionnaire de paquets* est une application qui permet de chercher les logi
 ### `apt`
 Utilitaire qui permet d'effectuer différentes opérations reliées à l'installation de programmes sur les distributions à bas *Debian*. Les opérations correspondent à la commande qu'on donne à `apt`; les plus communes sont décrites dans le tableau suivant :
 
-| Commande | Utilité | Exemple &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+| Commande | Utilité | Exemple |
 | -------- | ------- | ------- |
 | **install** | Installe le paquet spécifié | `apt install emacs` |
 | **remove** | Désinstalle le paquet spécifié | `apt remove emacs` |
