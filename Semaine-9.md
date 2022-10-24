@@ -59,7 +59,7 @@ Dans ce qui suit nous allons voir en quoi consiste chacune de ces étapes en ins
 
 > ATTENTION: Le paquet **build-essential** doit avoir été installé au préalable.
 
-### Obtenir le code source via une archive *tar*
+### 1. Obtenir le code source via une archive *tar*
 En général, le code source du programme est distribué sous la forme d'une archive de format *.tar* compressée. Téléchargez [celle du programme *nmap*](https://nmap.org/dist/nmap-7.93.tar.bz2) puis copiez le fichier dans votre répertoire personnel.
 
 Ensuite lancez la commande suivante pour extraire les fichiers de l'archive:
@@ -69,7 +69,7 @@ info@debian:~$ tar xzf nmap-7.93.tgz
 ```
 Cette commande créer le répertoire `nmap-7.93/` qui contient les sources du programme. Allez dans ce répertoire.
 
-### Configurer la compilation du programme
+### 2. Configurer la compilation du programme
 Dans le répertoire vous verrez plusieurs fichiers source (.cc et .h) et d'autres programmes. Un de ceux-ci est un programme exécutable nommé `configure`. Lancez-le avec la commande suivante:
 
 ```
@@ -77,7 +77,7 @@ info@debian:~/nmap-7.93$ ./configure
 ```
 Vous verrez de nombreux messages défiler à l'écran. Lorsque c'est terminé, vérifiez si les dernières lignes contiennent un message du type "Configuration complete": si c'est la cas, passez à l'étape suivante; sinon, identifiez les erreurs et corrigez-les avant de recommencer la configuration.
 
-### Compiler le programme
+### 3. Compiler le programme
 Le résultat de l'étape précédente est le *Makefile*, un fichier qui contient toutes les options et instructions à donner au compilateur afin que celui-ci crée les exécutables à partir du code. Pour lancer la compilation, on lance l'utilitaire `make` (qui appelle à son tour le compilateur `gcc` avec les options définies dans le *Makefile*). La commande est la suivante:
 ```
 info@debian:~/nmap-7.93$ make
@@ -86,7 +86,7 @@ Encore une fois vous verrez défiler des informations qui correspondent cette fo
 
 Si vous ne voyez aucun message d'erreur particulier, alors passez à la prochaine étape.
 
-### Installez le programme
+### 4. Installer le programme
 La dernière étape consiste à copier les programmes compilés vers les répertoires où ils pourront être utilisés dans l'ensemble du système linux: en effet, pour l'instant ils se trouvent toujours dans votre répertoire personnel. La commande est la suivante:
 
 ```
