@@ -12,6 +12,8 @@
 
 ## [Semaine 7-8 - Utilisateurs et permissions](https://github.com/otardi/420-113/wiki/Semaine-7-et-8)
 
+## [Semaine 9 - Installation de programmes](https://github.com/otardi/420-113/wiki/Semaine-9)
+
 ## Annexes
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
 + [Procédure de multi-amorçage *Windows 10* et *Linux Debian*](https://github.com/otardi/420-113/wiki/Annexe2)
