@@ -14,11 +14,11 @@ Utilitaire qui permet d'effectuer différentes opérations reliées à l'install
 
 | Commande | Utilité | Exemple |
 | :-------- | :------- | :------- |
-| **install** | Installe le paquet spécifié | `apt&nbsp;install emacs` |
+| **install** | Installe le paquet spécifié | `apt install emacs` |
 | **remove** | Désinstalle le paquet spécifié | `apt remove emacs` |
 | **search** | Recherche les paquets dont le nom ou la description contient le terme spécifié  | `apt search hex` |
 | **show** | Affiche les informations sur un paquet | `apt show cowsay` |
-| **update** | Met à jour la base de données locale des paquets disponibles sur les dépôts. Il est utile de lancer ce programme régulièrement. | `apt update` |
+| **update** | Met à jour la base de données locale des paquets disponibles sur les dépôts.<p> Il est utile de lancer ce programme régulièrement. | `apt update` |
 
 L'avantage d'utiliser `apt` pour installer des programmes est qu'il tient compte des dépendances: par exemple, si le logiciel **bmon** dépend de la librairie **libconfuse2** pour fonctionner correctement, `apt` se charge d'installer **libconfuse2** avant d'installer **bmon**.
 
