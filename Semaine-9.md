@@ -4,7 +4,7 @@ Il y a plusieurs façons d'installer des programmes dans un environnement linux.
 
 La plupart des logiciels et programmes disponibles dans une distribution linux sont ajoutés aux *dépôts logiciels* officiels de cette distribution. Ces dépôts sont simplement des serveurs à partir desquels on télécharge les logiciels lorsqu'on veut les installer; il peuvent contenir des milliers d'applications. Les programmes contenus dans un dépôt ont été testés par les développeurs, ce qui garantit un certain niveau de fiabilité.
 
-Il est quand même possible d'ajouter des dépôts "non-officiels", d'installer à partir de paquets qui ne proviennent pas de dépôts, ou encore de compiler des programme et de les installer à partir du code source. Dans ce chapitre nous verrons les 4 méthodes.
+En plus de cette méthode, il est possible d'installer à partir de paquets qui ne proviennent pas de dépôts, ou encore de compiler des programme et de les installer à partir du code source. Dans ce chapitre nous verrons les 3 méthodes.
 
 ## Installation à partir de dépôts
 Le *gestionnaire de paquets* est une application qui permet de chercher les logiciels disponibles sur les dépôts, les installer, les mettre à jour et les désinstaller. Dans la distribution *Debian* ce programme est `apt`.
