@@ -43,7 +43,7 @@ Il est possible de spécifier plusieurs catégories sur la même ligne, par exem
 
 Lorsqu'on fait des modifications à ce fichier, il faut mettre à jour les informations locales sur les logiciels avec la commande `apt update`.
 
-### `dpkg`
+## Installation de paquets avec `dpkg`
 Certains développeurs logiciels préfèrent ne pas inclure leurs applications aux dépôts officiels et distribuer directement les paquets. Dans les distributions *Debian* et les dérivées, ces paquets sont des fichiers ayant l'extension `.deb`. Pour les installer, il ne faut pas utiliser `apt`, mais plutôt le programme `dpkg`. Comme `apt`, `dpkg` télécharge et installe les dépendances du programme si elles sont absentes du système. Ce programme dispose de quelques options:
 
 | Option | Utilité | Exemple |
