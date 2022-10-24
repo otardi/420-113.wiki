@@ -14,7 +14,7 @@ Utilitaire qui permet d'effectuer différentes opérations reliées à l'install
 
 | Commande | Utilité | Exemple |
 | :-------- | :------- | :------- |
-| **install** | Installe le paquet spécifié | `apt install emacs` |
+| **install** | Installe le paquet spécifié | `apt&nbsp;install emacs` |
 | **remove** | Désinstalle le paquet spécifié | `apt remove emacs` |
 | **search** | Recherche les paquets dont le nom ou la description contient le terme spécifié  | `apt search hex` |
 | **show** | Affiche les informations sur un paquet | `apt show cowsay` |
