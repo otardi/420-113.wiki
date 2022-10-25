@@ -51,6 +51,7 @@ Certains développeurs logiciels préfèrent ne pas inclure leurs applications a
 | **-i** | Installe la paquet spécifié. | `dpkg -i app1.deb`|
 | **-r** | Supprime le paquet spécifié mais conserve ses dépendances. | `dpkg -r app1.deb` |
 | **-P** | Supprime les dépendances du paquet spécifié, y compris le paquet lui-même s'il n'est pas supprimé. | `dpkg -P app1.deb` |
+| **-l** | Affiche la liste des paquets installés | `dpkg -l` |
 
 ## Installation à partir des sources
 Il est possible d'installer des programmes à partir du code source. Puisque les programmes peuvent être codés dans une foule de langages (python, c, java, perl, rust, lua, bash...), la démarche n'est pas exactement la même dans tous les cas. Ici nous verrons la procédure générale pour télécharger, compiler et installer un programme en langage C sur linux.
