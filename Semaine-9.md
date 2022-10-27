@@ -22,7 +22,7 @@ Utilitaire qui permet d'effectuer différentes opérations reliées à l'install
 
 L'avantage d'utiliser `apt` pour installer des programmes est qu'il tient compte des dépendances: par exemple, si le logiciel **bmon** dépend de la librairie **libconfuse2** pour fonctionner correctement, `apt` se charge d'installer **libconfuse2** avant d'installer **bmon**.
 
-Il est possible d'installer plusieurs paquets en même temps en enumérant chacun d'eux à la suite de la commande, comme suit:
+Il est possible d'installer plusieurs paquets en même temps en énumérant chacun d'eux à la suite de la commande, comme suit:
 
 ```
 info@debian:~$ sudo apt install app1 app2 app3
