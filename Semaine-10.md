@@ -8,7 +8,7 @@ Lorsque le programme est codé dans un langage comme C, C++, C#, Java, Go ou Rus
 
 Lorsque le programme est codé dans un langage comme Javascript, Python, bash, Lua, Ruby ou Powershell, il faut lancer un autre programme qu'on appelle **interpréteur** qui lit le code ligne par ligne et le traduit en instructions qu'il envoit ensuite au CPU. On parle dans ce cas de langage *interprété*.
 
-Dans ce qui suit nous allons voir à l'Aide d'un exemple la différence entre langages compilés et interprétés.
+Dans ce qui suit nous allons voir à l'aide d'un exemple la différence entre langages compilés et interprétés.
 
 
 ### *Hello World* compilé
@@ -131,7 +131,7 @@ Pour voir toutes les variables d'environnement d'une session et leurs valeurs, l
 ```sh
 info@debian:~$ env
 ```
----------------------
+
 ## Gestion des processus
 Lorsqu'on lance un programme, son exécution correspond à un processus. Dans un système d'exploitation, de nombreux processus s'exécutent simultanément. Chacun est identifié par un nombre (le "Process ID", ou PID) et est associé à un utilisateur.
 
