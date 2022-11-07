@@ -1,5 +1,5 @@
 # Utilitaires et ligne de commande
-Jusqu'ici nous avons vus les commandes de base pour s'orienter dans le système de fichiers, administrer les permissions des utilisateurs et gérer les programmes qui s'exécutent. Mais très souvent on a besoin de chercher des informations précises dans des fichiers et de les afficher ou les sauvegarder dans des formats particuliers. Dans ce chapitre nous allons voir quelles sont les commandes qui permettent d'effectuer ces tâches; mais tout d'abord, commençons par quelques fonctionnalités qui facilitent l'utilisation de la ligne de commande.
+Jusqu'ici nous avons vu les commandes de base pour s'orienter dans le système de fichiers, administrer les permissions des utilisateurs et gérer les programmes qui s'exécutent. Mais très souvent on a besoin de chercher des informations précises dans des fichiers et de les afficher ou les sauvegarder dans des formats particuliers. Dans ce chapitre nous allons voir quelles sont les commandes qui permettent d'effectuer ces tâches; mais tout d'abord, commençons par quelques fonctionnalités qui facilitent l'utilisation de la ligne de commande.
 
 ## Historique
 À chaque fois qu'on tape une instruction sur la ligne de commande, celle-ci est mémorisée. Ceci permet de voir l'historique des commandes lancées et aussi d'y revenir aisément. 
@@ -54,7 +54,7 @@ Les données qui entrent et sortent d'un programme utilisent 3 "flux" (***stream
 Les opérateurs `>`, `>>`, `<` et `|` permettent de connecter ces flux de données à des fichiers ou à d'autres commandes, ce qui offre de nombreuses possibilités.
 
 ### `>` et `>>`: Redirection vers un fichier
-La commande `ls` envoie des données sur la sortie standard; c'est pourquoi on voit les résultats de son exécution sur le terminal:
+Prenons par exemple la commande `ls`. Celle-ci envoie des données sur la sortie standard; c'est pourquoi on voit les résultats de son exécution sur le terminal:
 ```
 info@debian:~$ ls
 Bureau  Documents  Images  Modèles  Musique  Public  Téléchargements  Vidéos
@@ -125,7 +125,7 @@ valeur.txt
 ## Affichage de fichiers
 La commande `cat` est bien utile pour afficher le contenu d'un fichier mais elle ne permet pas de bien contrôler cet affichage. Ceci peut être ennuyeux lorsque les fichiers à afficher sont très grands ou lorsqu'on n'a besoin que d'afficher un certain nombre de lignes de ceux-ci.
 
-Il existe d'autres commandes pour afficher les fichiers texte qui se révèlent très utiles dans ces contextes
+Il existe d'autres commandes pour afficher les fichiers texte qui se révèlent très utiles dans ces contextes.
 
 ### `head`
 Affiche les *n* premières lignes d'un fichier. Le nombre de lignes est passé comme une option à la commande; par exemple pour afficher les 5 premières lignes d'un fichier on fera la commande suivante:
@@ -135,14 +135,16 @@ info@debian:~$ head -5 /etc/passwd
 Si on ne spécifie pas un nombre de lignes en particulier, `head` affiche les 10 premières lignes.
 
 ### `tail`
-Semblable à `head`, mais pour les *n* dernières lignes d'un fichier:
+Semblable à `head`, mais pour les *n* **dernières** lignes d'un fichier:
 ```
 info@debian:~$ tail -5 /etc/passwd
 ```
 Si on ne spécifie pas un nombre de lignes en particulier, `tail` affiche les 10 dernières lignes.
 
 ### `more`
-Lorsqu'un fichier contient trop de lignes pour s'afficher en entier dans le terminal, `more` permet de l'afficher page par page. La barre d'espacement permet d'aller à la page suivante, et la flèche du haut de revenir au début de l'affichage.
+Lorsqu'un fichier contient trop de lignes pour s'afficher en entier dans le terminal, `more` permet de l'afficher page par page. 
++ La barre d'espacement permet d'aller à la page suivante;
++ a flèche du haut de revenir au début de l'affichage.
 ```
 info@debian:~$ more /etc/passwd
 ```
@@ -157,7 +159,7 @@ info@debian:~$ less /etc/passwd
 Deux commandes sont utiles pour chercher des fichiers ou encore des informations à l'intérieur de fichiers : `grep` et `find`.
 
 ### `grep`
-À la base, `grep` recherche une *expression régulière* (ou plus simplement une chaîne de caractères) dans un fichier et retourne toutes les lignes de ce fichier qui la contiennent. Dans l'exemple suivant, on cherche la chaîne des caractères "src" dans le fichier `/etc/apt/sources.list`:
+À la base, `grep` recherche une *expression régulière* (ou plus simplement une chaîne de caractères) dans un fichier et retourne toutes les lignes de ce fichier qui contiennent cette chaîne. Dans l'exemple suivant, on cherche la chaîne des caractères "src" dans le fichier `/etc/apt/sources.list`:
 ```
 info@debian:~$ grep "src" /etc/apt/sources.list
 deb-src http://debian.mirror.iweb.ca/debian/ bullseye main
@@ -189,7 +191,7 @@ Les options de **grep** sont très nombreuses. Le tableau suivant décrit les pl
 | -r | Fait une recherche récursive  | `grep -r "txt" /etc/init.d/` |
 
 ### `find`: rechercher des fichiers
-Cette commande est très complexe mais très versatile: elle permet de chercher des fichiers par leur nom ou n'importe quelle autre attribut (permissions, propriétaire, date de modification, etc.). La recherche est toujours récursive. Attention par contre: elle ne cherche pas dans le contenu des fichiers.
+Cette commande est assez complexe mais surtout très versatile: elle permet de chercher des fichiers par leur nom ou n'importe quelle autre attribut (permissions, propriétaire, date de modification, etc.). La recherche est toujours récursive. Attention par contre: elle ne cherche pas dans le contenu des fichiers.
 
 Dans un exemple simple, la commande suivante recherche dans le répertoire `/usr/share` et tous ses sous-répertoires les fichiers dont le nom commence par "app":
 ```
