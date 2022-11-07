@@ -93,7 +93,7 @@ Allo
 Salut
 ```
 #### `2>` : Rediriger les erreurs
-Les résultats des commandes et les erreurs ont des flux de sortie différents (respectivement STDOUT et STDERR) mais qui s'affichent les deux par défaut dans le terminal. L'effet de ceci est que les erreurs et les résultats d'une commande peuvent se mélanger à l'écran: par exemple :
+Les résultats des commandes et les erreurs ont des flux de sortie différents (respectivement STDOUT et STDERR) mais qui s'affichent les deux par défaut dans le terminal. L'effet de ceci est que les erreurs et les résultats d'une commande peuvent se mélanger à l'écran, par exemple :
 ```
 info@debian:~$ grep -l "config" /etc/*
 /etc/adduser.conf
