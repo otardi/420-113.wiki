@@ -92,6 +92,31 @@ info@debian:~$ cat fichier.txt
 Allo
 Salut
 ```
+#### `2>` : Rediriger les erreurs
+Les résultats des commandes et les erreurs ont des flux de sortie différents (respectivement STDOUT et STDERR) mais qui s'affichent les deux par défaut dans le terminal. L'effet de ceci est que les erreurs et les résultats d'une commande peuvent se mélanger à l'écran: par exemple :
+```
+info@debian:~$ grep -l "config" /etc/*
+/etc/adduser.conf
+grep: /etc/alsa: est un dossier
+grep: /etc/alternatives: est un dossier
+/etc/anacrontab
+grep: /etc/apache2: est un dossier
+grep: /etc/apparmor: est un dossier
+grep: /etc/apparmor.d: est un dossier
+(...)
+```
+La commande précédente recherche les fichiers qui contiennent le terme "config" et affiche leur nom à l'écran. Cependant la commande `grep` cause une erreur avec les dossiers car elle ne fonctionne qu'avec des fichiers ordinaires. Les messages à l'écran contiennent donc autant des noms de fichiers où "config" a été trouvé (par exemple `/etc/adduser`), mais aussi des messages d'erreur, ce qui peut rendre les réultats difficiles à lire.
+
+Il est possible de rediriger uniquement les erreurs afin de laisser uniquement les résultats de la commande s'afficher dans le terminal. Habituellement, on redirige les erreurs vers `/dev/null`, un fichier spécial qui agit comme une sorte de "trou noir" où tout ce qu'on écrit disparaît. La commande précédente avec redirection des erreurs est donc celle-ci:
+```
+info@debian:~$ grep -l "config" /etc/* 2> /dev/null
+/etc/adduser.conf
+/etc/anacrontab
+/etc/appstream.conf
+/etc/bogofilter.cf
+/etc/ca-certificates.conf
+(...)
+```
 
 ### `<` : Redirection à partir d'un fichier
 Il est aussi possible de faire l'inverse, c'est-à-dire de rediriger le contenu d'un fichier vers une commande, avec l'opérateur `<`. Dans l'exemple suivant, on donne à une variable une valeur lue dans un fichier avec la commande `read`:
