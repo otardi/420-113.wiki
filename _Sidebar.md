@@ -15,6 +15,9 @@
 ## [Semaine 9 - Installation de programmes](https://github.com/otardi/420-113/wiki/Semaine-9)
 
 ## [Semaine 10 - Exécutables et processus](https://github.com/otardi/420-113/wiki/Semaine-10)
+
+## [Semaine 11 - Utilitaires et ligne de commande](https://github.com/otardi/420-113/wiki/Semaine-11)
+
 ## Annexes
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
 + [Procédure de multi-amorçage *Windows 10* et *Linux Debian*](https://github.com/otardi/420-113/wiki/Annexe2)
