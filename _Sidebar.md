@@ -18,7 +18,7 @@
 
 ## [Semaine 11 - Utilitaires et ligne de commande](https://github.com/otardi/420-113/wiki/Semaine-11)
 
-## [Semaine 12 - Système de fichiers](https://github.com/otardi/420-113/wiki/Semaine-12)
+## [Semaine 12. - Système de fichiers](https://github.com/otardi/420-113/wiki/Semaine-12.1)
 
 ## Annexes
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
