@@ -54,14 +54,14 @@ Les fichiers texte ne sont cependant plus la manière recommandée de consulter 
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| **-n** | <nobr>`journalctl -n 20`</nobr> | (*new*) Suivie n'un nombre, affiche les *n* messages les plus récents. | 
-| **-f** | <nobr>`journalctl -f`</nobr> | (*follow*) Affiche les évènements du journal à mesure qu’ils surviennent. |
-| **-k** | <nobr>`journalctl -k`</nobr> | (*kernel*) Affiche les messages provenant du noyau |
-| **-k** | <nobr>`journalctl -u network`</nobr><br><nobr>`journalctl -u nginx`</nobr> | (*unit*) Affiche les messages provenant du service spécifié |
-| **-g** |  <nobr>`journalctl -g "sudo"`</nobr> | (*grep*) Affiche les messages qui contiennent la chaîne de caractères spécifiée |
-| **-b** | <nobr>`journalctl -b`</nobr><br><nobr>`journalctl -b -3`</nobr> | (*boot*) Affiche les messages du journal depuis le démarrage le plus récent enregistré dans les journaux. L'option **-b** peut être suivie d'un nombre séquentiel: par exemple `-b 1` donnera tous les messages depuis le premier démarrage enregistré. Si le nombre est négatif, l'ordre est inversé: par exemple `-b -1` donne tous les messages depuis l'avant-dernier démarrage. |  
-| <nobr>**--since**</nobr><br><nobr>**--until**</nobr> | <nobr>`journalctl --since 2022-08-23 10:30:00`</nobr><br> <nobr>`journalctl --until 17:23:20`</nobr><br> <nobr>`journalctl --since 30 min ago`</nobr> | Affiche les messages depuis / jusqu'à l'instant spécifié.<br>Celui-ci doit être au format `AAAA-MM-JJ HH:MM:SS` ou de type "2 hours ago" |
-| **_UID** | <nobr>`journalctl _UID=1002`</nobr> | Voir les entrées reliées à un utilisateur spécifié par don identifiant |
+| **-n** | (*new*) Suivie n'un nombre, affiche les *n* messages les plus récents. | <nobr>`journalctl -n 20`</nobr> |
+| **-f** | (*follow*) Affiche les évènements du journal à mesure qu’ils surviennent. | <nobr>`journalctl -f`</nobr> |
+| **-k** | (*kernel*) Affiche les messages provenant du noyau | <nobr>`journalctl -k`</nobr> |
+| **-k** | (*unit*) Affiche les messages provenant du service spécifié | <nobr>`journalctl -u network`</nobr>  <br><nobr>`journalctl -u nginx`</nobr> |
+| **-g** | (*grep*) Affiche les messages qui contiennent la chaîne de caractères spécifiée |  <nobr>`journalctl -g "sudo"`</nobr> |
+| **-b** | (*boot*) Affiche les messages du journal depuis le démarrage le plus récent enregistré dans les journaux. L'option **-b** peut être suivie d'un nombre séquentiel: par exemple `-b 1` donnera tous les messages depuis le premier démarrage enregistré. Si le nombre est négatif, l'ordre est inversé: par exemple `-b -1` donne tous les messages depuis l'avant-dernier démarrage. |<nobr>`journalctl -b`</nobr><br><nobr>`journalctl -b -3`</nobr> |  
+| <nobr>**--since**</nobr><br><nobr>**--until**<nobr> | Affiche les messages depuis / jusqu'à l'instant spécifié. Celui-ci doit être au format `AAAA-MM-JJ HH:MM:SS` ou de type "2 hours ago" | <nobr>`journalctl --since 2022-08-23 10:30:00`</nobr> <br><nobr>`journalctl --until 17:23:20`</nobr><br><nobr>`journalctl --since 30 min ago`</nobr> |
+| **_UID** | Voir les entrées reliées à un utilisateur spécifié par don identifiant | <nobr>`journalctl _UID=1002`</nobr> |
 
 ### Remarques importantes
 + Il est possible d'appeler la commande *journalctl* avec ou sans `sudo`. Si on l'appelle sans, on ne verra que les entrées de journal qu'un utilisateur ordinaire peut lire. Avec `sudo`, on verra toutes les entrées possibles.
