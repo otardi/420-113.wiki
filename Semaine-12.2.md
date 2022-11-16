@@ -3,7 +3,7 @@ Tous les systèmes d’exploitation sont dotés de services qui regroupent les i
 
 Sur linux on peut consulter différents journaux dans des fichiers qui se trouvent dans `/var/log`. Selon la distribution et les programmes installés, ils peuvent grandement varier mais la plupart des systèmes linux auront au minimum les journaux suivants :
 
-## `/var/log/syslog`
+### `/var/log/syslog`
 Regroupe les messages de tous les services et applications du système, sauf ceux qui sont associés à un processus d'authentification. Le format est :
 
 **DATE-HEURE HÔTE PROCESSUS: MESSAGE**
@@ -16,11 +16,11 @@ Apr 27 20:21:57 ubusrv systemd[1]: Started Session 3 of user olivier.
 Apr 27 20:22:28 ubusrv systemd[1]: Reloading.
 ```
 
-## `/var/log/messages`
+### `/var/log/messages`
 Regroupe des messages non-prioritaires provenant de diverses sources. Le format est semblable à celui de *syslog*.
 
 
-## `/var/log/auth.log`
+### `/var/log/auth.log`
 Contient tous les messages associés à un processus d'authentification: utilisation de *sudo*, ouvertures de session (réussies ou non), connexions par *ssh*, etc. Le format est semblable à celui de *syslog*.
 
 Par exemple:
@@ -31,7 +31,7 @@ Apr 26 20:21:42 ubusrv systemd: pam_unix(systemd-user:session): session opened f
 Apr 26 20:21:57 ubusrv sshd[1404]: Accepted password for olivier from 192.168.94.1 port 27822 ssh2
 ```
 
-## `/var/log/kern.log`
+### `/var/log/kern.log`
 Contient les messages relatifs au noyau linux et à ses modules (c'est-à-dire les pilotes de périphériques). Ses informations sont elles aussi contenues dans *syslog*. Le format est analogue aux autres journaux mais on y ajoute entre crochets le nombre de secondes après le démarrage où l'évènement a eu lieu.
 
 Par exemple:
@@ -44,7 +44,7 @@ Apr 26 20:20:44 debian kernel: [    8.574860] IPv6: ADDRCONF(NETDEV_CHANGE): ens
 
 > REMARQUE: La commande `dmesg` affiche le même type de messages que *kern.log* mais contient seulement les messages ayant été émis depuis le dernier démarrage. 
 
-## Autres services
+### Autres services
 Les autres programmes et services qui sont ajoutés au système, par exemple un serveur web, un pare-feu, un serveur de fichiers, etc. auront certainement eux aussi des journaux dont les entrées peuvent être d'un format différent de ceux qui précèdent; mais ils se trouveront quand même généralement dans le répertoire `/var/log`.  
 
 ## Consulter les journaux avec `journalctl`
