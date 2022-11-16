@@ -165,10 +165,10 @@ Les colonnes contiennent les informations suivantes:
 Les options les plus courantes sont celles-ci (attention, pour la commande `ps` certaines options sont précédées d'un tiret, d'autres non):  
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| **-a** | Affiche les processus lancés à partir de tous les terminaux | `ps -a` |
-| **u** | Affiche des colonnes supplémentaires, y compris le nom de l'utilisateur associé | `ps u` |
-| **x** | Affiche les processus lancés même ceux qui ne sont pas associés à un terminal | `ps x`  |
-| **-e** | Affiche tous les processus sans restriction | `ps -e` |
+| **-a** | Affiche les processus lancés à partir de tous les terminaux | <nobr>`ps -a`</nobr> |
+| **u** | Affiche des colonnes supplémentaires, y compris le nom de l'utilisateur associé | <nobr>`ps u`</nobr> |
+| **x** | Affiche les processus lancés même ceux qui ne sont pas associés à un terminal | <nobr>`ps x`</nobr>  |
+| **-e** | Affiche tous les processus sans restriction | <nobr>`ps -e`</nobr> |
 
 Il est possible de combiner des options, par exemple `ps -e u`.
 

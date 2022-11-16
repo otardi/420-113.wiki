@@ -160,9 +160,9 @@ Les options les plus courantes sont les suivantes:
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| `-h` | Affiche l'espace utilisé en K, M ou G | `du -h /etc` |
-| `-s` | Affiche le total seulement | `du -s /` |
-| `-d` | Limite l'affichage à une profondeur ("depth") donnée, spécifié par une valeur numérique | `du -d 2 /var` |
+| `-h` | Affiche l'espace utilisé en K, M ou G | <nobr>`du -h /etc`</nobr> |
+| `-s` | Affiche le total seulement | <nobr>`du -s /`</nobr> |
+| `-d` | Limite l'affichage à une profondeur ("depth") donnée, spécifié par une valeur numérique | <nobr>`du -d 2 /var`</nobr> |
 
 
 ### `df`
@@ -181,8 +181,8 @@ tmpfs              195M    108K  195M   1% /run/user/1000
 Les deux options les plus courantes sont les suivantes:
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| `-h` | Affiche l'espace utilisé en K, M ou G | `df -h` |
-| `-T` | Affiche le type du système de fichiers parmi les résultats | `df -T` |
+| `-h` | Affiche l'espace utilisé en K, M ou G | <nobr>`df -h`</nobr> |
+| `-T` | Affiche le type du système de fichiers parmi les résultats | <nobr>`df -T`</nobr> |
 
 
 

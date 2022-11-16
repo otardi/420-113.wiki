@@ -25,10 +25,10 @@ Permet de créer des utilisateurs en une seule commande; les informations autres
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| `-m` | Crée le répertoire personnel au même nom que l'utilisateur | `useradd -m bob` |
-| `-d` | Utilisé avec l'option `-m`, permet de spécifier un répertoire personnel différent | `useradd -md /home/tmp bob` |
-| `-s` | Permet de spécifier un "shell" | `useradd -s /bin/bash bob` |
-| `-G` | Associe des groupes supplémentaires à l'utilisateur | `useradd -G groupe1,groupe2 bob` |
+| `-m` | Crée le répertoire personnel au même nom que l'utilisateur | <nobr>`useradd -m bob`</nobr> |
+| `-d` | Utilisé avec l'option `-m`, permet de spécifier un répertoire personnel différent | <nobr>`useradd -md /home/tmp bob`</nobr> |
+| `-s` | Permet de spécifier un "shell" | <nobr>`useradd -s /bin/bash bob`</nobr> |
+| `-G` | Associe des groupes supplémentaires à l'utilisateur | <nobr>`useradd -G groupe1,groupe2 bob`</nobr> |
 
 *Exemples*
 ```
@@ -112,8 +112,8 @@ Permet de changer les informations d'un groupe. Généralement on change son nom
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| `-g` | Changer l'ID du groupe. L'option est suivie du nouvel ID. | `groupmod -g 999 groupe1` |
-| `-n` | Changer le nom du groupe. L'option est suivie du nouveau nom. | `groupmod -n gr1 groupe1` |
+| `-g` | Changer l'ID du groupe. L'option est suivie du nouvel ID. | `groupmod -g 999 groupe1`</nobr> |
+| `-n` | Changer le nom du groupe. L'option est suivie du nouveau nom. | `groupmod -n gr1 groupe1`</nobr> |
 
 
 ### `usermod`
@@ -121,13 +121,13 @@ Permet d'effectuer la gestion d'un compte utilisateur.
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| `-u` | Changer l'ID de l'utilisateur. L'option est suivie du nouvel ID. | `usermod -u 1100 alice` |
-| `-l` | Changer le nom de l'utilisateur. L'option est suivie du nouveau nom. | `usermod -l mvasquez maria` |
-| `-aG` | Ajouter l'utilisateur à un ou plusieurs groupes. | `usermod -aG groupe1 alice` |
-| `-md` | Créer un nouveau répertoire personnel et y déplacer le contenu de l'ancien | `usermod -md /home/temp kratos` |
-| `-s` | Créer le *shell* de l'utilisateur. | `usermod -s /bin/bash sami` |
-| `-L` | Verrouiller le compte. | `usermod -L bob` |
-| `-U` | Déerrouiller le compte. | `usermod -U bob` |
+| `-u` | Changer l'ID de l'utilisateur. L'option est suivie du nouvel ID. | <nobr>`usermod -u 1100 alice`</nobr> |
+| `-l` | Changer le nom de l'utilisateur. L'option est suivie du nouveau nom. | <nobr>`usermod -l mvasquez maria`</nobr> |
+| `-aG` | Ajouter l'utilisateur à un ou plusieurs groupes. | <nobr>`usermod -aG groupe1 alice`</nobr> |
+| `-md` | Créer un nouveau répertoire personnel et y déplacer le contenu de l'ancien | <nobr>`usermod -md /home/temp kratos`</nobr> |
+| `-s` | Créer le *shell* de l'utilisateur. | <nobr>`usermod -s /bin/bash sami`</nobr> |
+| `-L` | Verrouiller le compte. | <nobr>`usermod -L bob`</nobr> |
+| `-U` | Déverrouiller le compte. | <nobr>`usermod -U bob`</nobr> |
 
 ## Autres commandes utiles
 ### `whoami`

@@ -207,13 +207,13 @@ grep: /etc/apt/trusted.gpg.d: est un dossier
 Les options de **grep** sont très nombreuses. Le tableau suivant décrit les plus communes:
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| -i | Ignorer la casse (maj/min)  | `grep -i "txt" fichier` |
+| -i | Ignorer la casse (maj/min)  | <nobr>`grep -i "txt" fichier`</nobr> |
 | -v | Inverser la recherche: retourne les lignes qui ne contiennent pas l'expression |  |
 | -c | Affiche le nombre de lignes du fichier où une correspondance a été trouvée |  |
 | -l | Affiche seulement le nom des fichiers où une correspondance a été trouvée  |  |
 | -n | Affiche devant chaque résultat le numéro de ligne du fichier |  |
-| -C | Affiche le contexte (nombre de lignes avant et après la correpsondance). L'option doit être suivi d'un nombre. | `grep -C 2 "txt" fichier`  |
-| -r | Fait une recherche récursive  | `grep -r "txt" /etc/init.d/` |
+| -C | Affiche le contexte (nombre de lignes avant et après la correpsondance). L'option doit être suivi d'un nombre. | <nobr>`grep -C 2 "txt" fichier`</nobr>  |
+| -r | Fait une recherche récursive  | <nobr>`grep -r "txt" /etc/init.d/`</nobr> |
 
 ### `find`: rechercher des fichiers
 Cette commande est assez complexe mais surtout très versatile: elle permet de chercher des fichiers par leur nom ou n'importe quelle autre attribut (permissions, propriétaire, date de modification, etc.). La recherche est toujours récursive. Attention par contre: elle ne cherche pas dans le contenu des fichiers.
@@ -225,13 +225,13 @@ info@debian:~$ find /usr/share -name app*
 Les options de la commande permettent de spécifier le critère de recherche. Le tableau suivant décrit les plus courants:
 | Option | Critère | Exemple |
 | ------ | ------- | ------- |
-| -name | Le nom du fichier contient les caractères spécifiés | `find /usr/share -name app*` |
-| -iname | Le nom du fichier contient les caractères spécifiés, sans tenir compte de la casse | `find /usr/share -iname app*` |
-| -perm | Le fichier a les permissions spécifiées (mode octal) | `find /home/info -perm 644` |
-| -size | Recherche les fichiers correspondant à une taille donnée. "+" et "-" permettent de rechercher des fichiers dont la taille est supérieure ou inférieure à celle donnée. On peut utiliser `k`, `M` ou `G`. | `find /home/info -size +1k` |
-| -user | Recherche des fichiers appartenant à l'utilisateur spécifié | `find /home/info -user bob` |
-| -group | Recherche des fichiers appartenant au groupe spécifié | `find /home/info -group webmin` |
-| -maxdepth | Limite la profondeur de la recherche dans les sous-répertoires | `find /home/info` |
+| -name | Le nom du fichier contient les caractères spécifiés | <nobr>`find /usr/share -name app*`</nobr> |
+| -iname | Le nom du fichier contient les caractères spécifiés, sans tenir compte de la casse | <nobr>`find /usr/share -iname app*`</nobr> |
+| -perm | Le fichier a les permissions spécifiées (mode octal) | <nobr>`find /home/info -perm 644`</nobr> |
+| -size | Recherche les fichiers correspondant à une taille donnée. "+" et "-" permettent de rechercher des fichiers dont la taille est supérieure ou inférieure à celle donnée. On peut utiliser `k`, `M` ou `G`. | <nobr>`find /home/info -size +1k`</nobr> |
+| -user | Recherche des fichiers appartenant à l'utilisateur spécifié | <nobr>`find /home/info -user bob`</nobr> |
+| -group | Recherche des fichiers appartenant au groupe spécifié | <nobr>`find /home/info -group webmin`</nobr> |
+| -maxdepth | Limite la profondeur de la recherche dans les sous-répertoires | <nobr>`find /home/info`</nobr> |
 
 
 ## Formater et filtrer les informations

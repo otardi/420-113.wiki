@@ -14,11 +14,11 @@ Utilitaire qui permet d'effectuer différentes opérations reliées à l'install
 
 | Commande | Utilité | Exemple |
 | :-------- | :------- | :------- |
-| **install** | Installe le paquet spécifié | `apt install emacs` |
-| **remove** | Désinstalle le paquet spécifié | `apt remove emacs` |
-| **search** | Recherche les paquets dont le nom ou la description contient le terme spécifié  | `apt search hex` |
-| **show** | Affiche les informations sur un paquet | `apt show cowsay` |
-| **update** | Met à jour la base de données locale des paquets disponibles sur les dépôts.<p> Il est utile de lancer ce programme régulièrement. | `apt update` |
+| **install** | Installe le paquet spécifié | <nobr>`apt install emacs`</nobr> |
+| **remove** | Désinstalle le paquet spécifié | <nobr>`apt remove emacs`</nobr> |
+| **search** | Recherche les paquets dont le nom ou la description contient le terme spécifié  | <nobr>`apt search hex`</nobr> |
+| **show** | Affiche les informations sur un paquet | <nobr>`apt show cowsay`</nobr> |
+| **update** | Met à jour la base de données locale des paquets disponibles sur les dépôts.<p> Il est utile de lancer ce programme régulièrement. | <nobr>`apt update`</nobr> |
 
 L'avantage d'utiliser `apt` pour installer des programmes est qu'il tient compte des dépendances: par exemple, si le logiciel **bmon** dépend de la librairie **libconfuse2** pour fonctionner correctement, `apt` se charge d'installer **libconfuse2** avant d'installer **bmon**.
 
@@ -48,10 +48,10 @@ Certains développeurs logiciels préfèrent ne pas inclure leurs applications a
 
 | Option | Utilité | Exemple |
 | ------ | ------- | ------- |
-| **-i** | Installe la paquet spécifié. | `dpkg -i app1.deb`|
-| **-r** | Supprime le paquet spécifié mais conserve ses dépendances. | `dpkg -r app1.deb` |
-| **-P** | Supprime les dépendances du paquet spécifié, y compris le paquet lui-même s'il n'est pas supprimé. | `dpkg -P app1.deb` |
-| **-l** | Affiche la liste des paquets installés | `dpkg -l` |
+| **-i** | Installe la paquet spécifié. | <nobr>`dpkg -i app1.deb`</nobr>|
+| **-r** | Supprime le paquet spécifié mais conserve ses dépendances. | <nobr>`dpkg -r app1.deb`</nobr> |
+| **-P** | Supprime les dépendances du paquet spécifié, y compris le paquet lui-même s'il n'est pas supprimé. | <nobr>`dpkg -P app1.deb`</nobr> |
+| **-l** | Affiche la liste des paquets installés | <nobr>`dpkg -l`</nobr> |
 
 ## Installation à partir des sources
 Il est possible d'installer des programmes à partir du code source. Puisque les programmes peuvent être codés dans une foule de langages (python, c, java, perl, rust, lua, bash...), la démarche n'est pas exactement la même dans tous les cas. Ici nous verrons la procédure générale pour télécharger, compiler et installer un programme en langage C sur linux.
