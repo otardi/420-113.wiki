@@ -75,12 +75,11 @@ ceci est une phrase
 ```
 ## Conditions 
 Les structures conditionnelles doivent avoir la syntaxe suivante:
-
-**if \[\[ CONDITION \]\]; then**
-
-**EXPRESSION** 
-
-**fi**
+```
+if [[ CONDITION ]]; then
+EXPRESSION
+fi
+```
 
 Attention, les espaces entre `[[` et `]]` et la condition sont importants!
 
