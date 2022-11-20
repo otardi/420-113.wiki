@@ -76,7 +76,7 @@ ceci est une phrase
 ## Conditions 
 Les structures conditionnelles doivent avoir la syntaxe suivante:
 
-**if \[[ CONDITION \]]; then**
+**if \[\[ CONDITION \]\]; then**
 
 **EXPRESSION** 
 
