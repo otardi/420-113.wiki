@@ -22,6 +22,10 @@
 
 ## [Semaine 12.2 - Journaux système](https://github.com/otardi/420-113/wiki/Semaine-12.2)
 
+## [Semaine 13 - PRogrammation *bash*](https://github.com/otardi/420-113/wiki/Semaine-13)
+
+
+
 ## Annexes
 + [Création d'une VM *Debian* dans *VMWare Workstation*](https://github.com/otardi/420-113/wiki/Annexe1)
 + [Procédure de multi-amorçage *Windows 10* et *Linux Debian*](https://github.com/otardi/420-113/wiki/Annexe2)
