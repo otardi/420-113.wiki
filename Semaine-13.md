@@ -1,9 +1,9 @@
 # Programmation *bash*
-Dans cette sections, nous allons voir quels sont les bases de la programmation "shell" avec l'interpréteur de commandes *bash*.
+Dans cette section, nous allons voir quels sont les bases de la programmation "shell" avec l'interpréteur de commandes *bash*.
 
 Dans les systèmes linux, on peut créer des programmes pour organiser l'exécution de toutes les commandes qu'on a vues jusqu'ici. Le programme *bash* le plus simple qu'on peut imaginer est un fichier dans lequel on met une série de commandes linux, une par ligne. Les programmes les plus complexes utilisent (comme n'importe quel langage de programmation) des variables, des conditions ("if") et des boucles ("while" ou "for"). D'ailleurs, plusieurs commandes de linux, par exemple *gunzip*, *adduser* et *which* sont en réalité des programmes écrits en *bash*.
 
-Par exemple, voici un programme simple qui supprime tout le contenu d'un répertoire et y crée 3 fichiers:
+Par exemple, voici un programme simple qui supprime tout le contenu d'un répertoire et y crée 2 fichiers:
 ```sh
 echo "Supprimer le contenu"
 rm -r /home/info/travail/
@@ -42,7 +42,7 @@ info@debian:~$ a=bonjour
 info@debian:~$ b=vous
 info@debian:~$ echo $a $b
 bonjour vous
-info@debian:~$ echo $a "tout le monde"
+info@debian:~$ echo "$a tout le monde"
 bonjour tout le monde
 ```
 ### Valeurs numériques
@@ -76,7 +76,7 @@ ceci est une phrase
 ## Conditions 
 Les structures conditionnelles doivent avoir la syntaxe suivante:
 
-**if [[ CONDITION ]]; then**
+**if \[[ CONDITION \]]; then**
 
 **EXPRESSION** 
 

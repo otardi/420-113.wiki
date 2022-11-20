@@ -24,7 +24,7 @@ Ce wiki contient les notes du cours Système d'exploitation.
 
 [Semaine 12.2 - Journaux système](https://github.com/otardi/420-113/wiki/Semaine-12.2)
 
-[Semaine 13 - PRogrammation *bash*](https://github.com/otardi/420-113/wiki/Semaine-13)
+[Semaine 13 - Programmation *bash*](https://github.com/otardi/420-113/wiki/Semaine-13)
 
 
 
