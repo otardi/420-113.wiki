@@ -77,7 +77,7 @@ ceci est une phrase
 Les structures conditionnelles doivent avoir la syntaxe suivante:
 ```
 if [[ CONDITION ]]; then
-EXPRESSION
+    EXPRESSION
 fi
 ```
 
@@ -165,13 +165,78 @@ if [[ -z $mot1 || -z $mot2 ]]; then
 fi
 ```
 
+## Boucles
+Les boucles en *bash* sont, comme dans la plupart des langages de programmation, de deux types: il y a les boucles **while** et les boucles **for**. Les contextes d'utilisation de chacune sont différents.
+
+### `while`
+Les boucles *while* doivent avoir la syntaxe suivante:
+```
+while [[ CONDITION ]]; do
+    EXPRESSION
+done
+```
+Le cas le plus simple est celui d'une boucle basée sur un compteur. Dans l'exemple suivant, on affiche la variable `$i` tant que sa valeur est inférieure à 10:
+```sh
+i=0
+while [[ $i -lt 10 ]]; do
+    echo $i
+    i=$(($i+1))
+done
+```
+On peut également utiliser des boucles infinies "while-true" lorsqu'on veut arrêter une itération uniquement au moment où une donnée est reçue. Par exemple, dans le code suivant, on boucle jusqu'à ce que l'utilisateur entre le mot "stop":
+```sh
+while true; do
+	read mot
+	if [[ $mot = "stop" ]]; then 
+		echo $seq
+		break	
+	fi
+	seq=$seq$mot
+done
+```
+Le mot-clé `break` est ici utilisé pour sortir de la boucle. 
+
+Enfin, les boucles *while* sont souvent utilisées pour lire une à une les lignes d'un fichier. Dans ce cas on doit utiliser une redirection *à partir* d'un fichier avec l'opérateur `<`, comme suit:
+```sh
+while read ligne; do
+	echo $ligne | wc -m
+done < fichier.txt
+```
+Dans cet exemple la commande `wc -m` permet de compter le nombre de caractères (incluant les sauts de ligne) de chaque ligne du fichier.
 
 <!--
-## Boucles
-for
-while < read line
++ useradd (exercice avec userdel)
 
-## Arguments
-arguments $@, $1, etc
+
+### `for`
+On utilise *for* lorsque ce qui contrôle l'itération est un compteur ou des éléments d'une liste. La syntaxe est la suivante:
+```
+for ELEMENT in LISTE; do
+    EXPRESSION
+done
+```
+**ELEMENT** est une variable qui correspond à un élément de la liste différent pour chaque itération de la boucle. La LISTE peut être exprimée de différentes manières. 
+
+Dans un premier cas, elle peut être une simple énumération de valeurs:
+```sh
+for a in 12 13 ananas go tiger; do
+	echo $a
+done
+```
+
+Lorsque les valeurs font partie d'une séquence de nombres entiers, on peut la spécifier entre accolades comme suit:
+```sh
+for i in {10..30}; do
+	echo $i
+done
+```
+
+Aussi, tout 
+
+LIST -> $(ls), énumération (a b c d), {0..20}, répertoire avec *
+
+## Arguments d'un script
+$#, $@, $0, $1, etc
+
 -->
 
