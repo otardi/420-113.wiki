@@ -265,10 +265,10 @@ Des variables spéciales peuvent être utilisées dans le programme pour référ
 
 | Variable | Valeur |
 | -------- | ------ |
-| $0 | Le nom du fichier du programme |
-| $1, $2, etc. | Le 1er, 2e, etc. argument du programme |
-| $# | Le nombre d'arguments passés au programme |
-| $@ | La liste des arguments du programme |
+| `$0` | Le nom du fichier du programme |
+| `$1`, `$2`, etc. | Le 1er, 2e, etc. argument du programme |
+| `$#` | Le nombre d'arguments passés au programme |
+| `$@` | La liste des arguments du programme |
 
 Le programme suivant illustre comment ces variables peuvent être utilisées:
 ```sh
