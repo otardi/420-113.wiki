@@ -284,3 +284,12 @@ done
 ```
 
 
+
+<!-- EXERCICES
+Afficher tous les fichiers du répertoire courant qui ont les extensions .c .sh ou .py
+Renommer tous les fichiers du répertoire courant avec la date e.g. fichier1_2022-11-28
+Si un fichier s'appelle .py et qu'il n'a pas #!/usr/bin/python3, on l'ajoute
+Pour tous les fichiers qui s'appellent ...
+Pour tous les fichiers qui s'appellent $1 et n'ont pas $2 ...
+Si un fichier s'appelle .sh et qu'il n'a pas #!/bin/bash, on l'ajoute, on enlève le .sh et on fait un ln -s /dans /usr/local/bin
+!>
